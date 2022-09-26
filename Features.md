@@ -26,7 +26,7 @@
 ### Reviews (CRUD)
 * Create a Review
 * Read all Reviews of Each Story
-* Updatea Review
+* Update a Review
 * Delete a Review
 
 
