@@ -1,4 +1,4 @@
-![cruncyscroll-schema](https://cdn.discordapp.com/attachments/586690728751661146/1024061710782443540/unknown.png)
+![cruncyscroll-schema](https://media.discordapp.net/attachments/586690728751661146/1024105231165952050/unknown.png?width=584&height=774)
 
 ## Users
 
@@ -60,3 +60,15 @@
 
 * `user_id` references `users` table
 * `story_id` references `stories` table
+
+## Votes
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| user_id       | integer   | not null, foreign key          |
+| review_id     | integer   | not null, foreign key          |
+| vote          | boolean   | not null                       |
+
+* `user_id` references `users` table
+* `review_id` references `reviews` table
