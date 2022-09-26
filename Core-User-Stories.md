@@ -92,7 +92,7 @@
 
 ### Read Stories in Lists
 * As a logged in user, I want to be able to view the books in a custom list/watchlist, so I can see how I have categorized my stories.
-  * When I'm on the `/lists` page (to view watchlist stories) or the `/lists/:list_id` page  (to view custom stories):
+  * When I'm on the `/lists` page (to view stories in my watchlist) or the `/lists/:list_id` page  (to view stories in my custom lists):
     * I will be able to see a list of stories for the specific list I am viewing.
 
 ### Update (add/remove) Stories in Lists
