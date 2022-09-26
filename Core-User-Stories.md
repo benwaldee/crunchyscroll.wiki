@@ -89,3 +89,15 @@
 * As a logged in user, I want to be able to update my lists, so I can change their name if I want to. 
   * When I'm on the `/lists` page:
    * I can click on three dots to open up an dropdown with the option to delete or rename the list.
+
+### Read Stories in Lists
+* As a logged in user, I want to be able to view the books in a custom list/watchlist, so I can see how I have categorized my stories.
+  * When I'm on the `/lists` page (to view watchlist stories) or the `/lists/:list_id` page  (to view custom stories):
+    * I will be able to see a list of stories for the specific list I am viewing.
+
+### Update (add/remove) Stories in Lists
+* As a logged in user, I want to be able to update the books in a custom list/watchlist, so I can change how I have categorized my stories.
+  * When I'm on the `/lists` page (to remove stories from my watchlist) or the `/lists/:list_id` page (to remove stories from custom lists):
+    * I will be able to remove a story from a list by clicking a delete icon. 
+  * When I’m on the `/stories/:story_id` page::
+    * I will be able to add a story to a list by clicking a button. 
