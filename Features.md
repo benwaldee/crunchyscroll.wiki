@@ -39,6 +39,9 @@
 ## Search bar
 * Search for stories
 
+## Toggle mode
+* Light or dark mode
+
 
 
 
