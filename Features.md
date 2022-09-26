@@ -30,7 +30,7 @@
 * Delete a Review
 
 
-### Stories -> Lists (Partial CRUD)
+### Stories &rarr Lists (Partial CRUD)
 * Read Stories in Lists
 * Add/Update/Delete Stories to/from Lists (UPDATE)
 
