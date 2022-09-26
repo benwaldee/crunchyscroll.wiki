@@ -33,8 +33,8 @@
 * Delete a Review
 
 ### Votes (partial CRUD)
-* Update positive/negative votes on reviews
-
+* Create a vote for a review
+* Read votes on a review
 
 ## Bonus
 
