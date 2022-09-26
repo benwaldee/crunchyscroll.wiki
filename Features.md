@@ -1,4 +1,4 @@
-# crunchyscroll
+# Crunchyscroll
 
 ## Authorization
 * Login 
