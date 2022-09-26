@@ -26,8 +26,9 @@
 ### Reviews (CRUD)
 * Create a Review
 * Read all Reviews of Each Story
+* Updatea Review
 * Delete a Review
-* Edit a Review
+
 
 ### Stories -> Lists (Partial CRUD)
 * Read Stories in Lists
