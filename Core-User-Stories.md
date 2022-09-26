@@ -74,7 +74,7 @@
 * As a logged in user, I want to be able to view all my lists, so I can see what categories I have created for my stories, or check my watchlist.
   * When I'm on the `/lists` page:
     * There is a toggleable menu so I can click and look into the default watchlist, or click to see custom lists.
-    * Clicking on a custom list
+    * Clicking on a custom list then redirects me to the `/lists/:list_id` page.
 
 * As a logged in user, I want to be able to view one of my custom lists, so I can see what is inside of it.
   * When I'm on the `/lists/:list_id` page:
