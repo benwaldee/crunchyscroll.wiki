@@ -23,16 +23,18 @@
 * Update Lists
 * Delete Lists
 
+* Read Stories in Lists
+* Update Stories to/from Lists (add/delete)
+
 ### Reviews (CRUD)
 * Create a Review
 * Read all Reviews of Each Story
 * Update a Review
 * Delete a Review
 
+### Votes (partial CRUD)
+* Update positive/negative votes on reviews
 
-### Stories &rarr; Lists (Partial CRUD)
-* Read Stories in Lists
-* Add/Update/Delete Stories to/from Lists (UPDATE)
 
 ## Bonus
 
