@@ -23,7 +23,7 @@
 ![text](https://media.discordapp.net/attachments/586690728751661146/1024082345067810816/unknown.png)
 
 ### Bottom
-![text](https://media.discordapp.net/attachments/586690728751661146/1024104098280247358/unknown.png?width=1434&height=751)
+![text](https://media.discordapp.net/attachments/586690728751661146/1024105004233142362/unknown.png?width=1434&height=751)
 
 ## Lists pages
 ### Watchlist toggled
